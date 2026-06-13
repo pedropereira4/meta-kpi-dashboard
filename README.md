@@ -70,7 +70,7 @@ SEC_HEADERS = {"User-Agent": "Your Name your@email.com"}
 ```
 meta-kpi-dashboard/
 │
-├── meta_dashboard_sec.py   # main dashboard
+├── meta_dashboard.py   # main dashboard
 └── README.md
 ```
 
