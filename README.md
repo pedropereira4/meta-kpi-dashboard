@@ -55,7 +55,7 @@ Financial data is sourced directly from the SEC EDGAR XBRL API (`data.sec.gov`),
 
 ```bash
 pip install streamlit plotly pandas requests yfinance
-streamlit run meta_dashboard_sec.py
+streamlit run meta_dashboard.py
 ```
 
 One thing to update before running — the SEC requires an identifying User-Agent on all API requests:
